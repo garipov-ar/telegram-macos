@@ -1,7 +1,7 @@
 name: Loom fork build
 
 # Runs untrusted pull request code. Hosted runners only, no secrets, read-only
-# token, no persisted credentials. Only pushes to loom save caches.
+# token, no persisted credentials. Only pushes to ci/loom save caches.
 on:
   pull_request:
     branches: [loom]

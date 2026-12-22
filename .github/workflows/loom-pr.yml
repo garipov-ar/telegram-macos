@@ -1,4 +1,4 @@
-name: Loom PR
+name: Loom fork build
 
 # Runs untrusted pull request code. Hosted runners only, no secrets, read-only
 # token, no persisted credentials. Only pushes to loom save caches.
@@ -7,7 +7,7 @@ on:
     branches: [loom]
     types: [opened, synchronize, reopened, ready_for_review, labeled]
   push:
-    branches: [loom]
+    branches: [ci/loom]
     paths-ignore: ['**/*.md', 'docs/**', '.github/ISSUE_TEMPLATE/**', '.github/BLOCKED_CONTRIBUTORS']
 
 permissions:
